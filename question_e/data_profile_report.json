@@ -1,0 +1,55 @@
+{
+  "dataset_path": "D:\\jobs\\codingtest\\question_e\\DFC_FACILITY.csv",
+  "row_count": 7557,
+  "column_count": 142,
+  "confirmed_columns": {
+    "mortality": "Mortality Rate (Facility)",
+    "mortality_time_period": "SMR Date"
+  },
+  "mortality_profile": {
+    "numeric_rows": 7273,
+    "blank_rows": 284,
+    "non_numeric_rows": 0,
+    "numeric_stats_excluding_non_numeric": {
+      "count": 7273,
+      "min": 0.0,
+      "max": 66.4,
+      "mean": 21.796658875292174,
+      "median": 21.3
+    },
+    "non_numeric_values_top5": []
+  },
+  "smr_date_profile": {
+    "parse_success_rows": 7557,
+    "parse_failed_rows": 0,
+    "top_values": [
+      {
+        "value": "01Jan2021-31Dec2024",
+        "count": 7557
+      }
+    ],
+    "period_length_days_top5": [
+      {
+        "days": 1461,
+        "count": 7557
+      }
+    ],
+    "monthly_granularity_available": false,
+    "parsed_period_fields": {
+      "period_start_field_name": "period_start",
+      "period_end_field_name": "period_end"
+    }
+  },
+  "documented_fallback_response": {
+    "status": "fallback_required",
+    "reason": "Monthly granularity is unavailable in source data. All parsable SMR periods are multi-day ranges beyond a single month.",
+    "fallback_granularity": "period",
+    "period_column": "SMR Date",
+    "period_mapping": {
+      "period_start": "parsed from the first segment of 'SMR Date'",
+      "period_end": "parsed from the second segment of 'SMR Date'"
+    },
+    "dominant_period_value": "01Jan2021-31Dec2024",
+    "dominant_period_length_days": 1461
+  }
+}
